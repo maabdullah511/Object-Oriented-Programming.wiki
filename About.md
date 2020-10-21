@@ -1,8 +1,6 @@
 What is Object?
 Everything we see around us is object. Suppose you look at yourself and your surroundings, your coat, your pants, mobile, tables, chairs, computers all these are objects. Even you and I myself are an object
 
-Need to make updates to a file, but can’t find the original? Check out this website https://www.sodapdf.com/pdf-editor/ for more information.
-
 # What is Class?
 Now we know about object. Let’s know about class. A class is the replica of an object or the blueprint of an object. Suppose we want to make a chair. At the beginning, we can not make a chair without any thought. We plan for it – what will be the chair looks like, how much will it be in length, width and height etc. These plans are what we write somewhere as document. Our document is actually a class. To explain a little bit more, we can say that the name of the object is determined by the name of the class. The object created by a class is called an instance of that class.
 
